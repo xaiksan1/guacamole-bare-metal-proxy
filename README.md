@@ -39,7 +39,7 @@ Internet → Nginx (443/80) → Tomcat 9 (8080) → Guacamole → guacd (4822) �
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/guacamole-bare-metal-proxy.git
+git clone https://github.com/xaiksan1/guacamole-bare-metal-proxy.git
 cd guacamole-bare-metal-proxy
 
 # Run the installation script
@@ -147,8 +147,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 For support and questions:
 
-- Create an [Issue](https://github.com/your-username/guacamole-bare-metal-proxy/issues)
-- Check the [Wiki](https://github.com/your-username/guacamole-bare-metal-proxy/wiki)
+- Create an [Issue](https://github.com/xaiksan1/guacamole-bare-metal-proxy/issues)
+- Check the [Wiki](https://github.com/xaiksan1/guacamole-bare-metal-proxy/wiki)
 - Review the [Installation Guide](docs/installation-guide.md)
 
 ---
